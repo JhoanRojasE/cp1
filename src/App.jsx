@@ -1,4 +1,4 @@
-import { BrowserRouter, Router, Route } from 'react-router-dom'
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
 
 import './App.css'
 import Navbar from './components/layout/Navbar'
@@ -20,7 +20,7 @@ function App(){
           <Route path="/contact" element={<Contact />} />
       </Routes>
 
-      <WhatsAppButton />
+      <WhatsAppButton />  
     </BrowserRouter>
   );
 }
